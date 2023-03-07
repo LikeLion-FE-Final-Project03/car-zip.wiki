@@ -1,24 +1,24 @@
-# [👋 Home](https://github.com/LikeLion-FE-React-Project-03/client/wiki)
+# [👋 Home](https://github.com/LikeLion-FE-Final-Project-03/client/wiki)
 
 # 🎨 Agile Process
 
 <details> 
 <summary>🌤️ Daily Scrum</summary>
 <ul>
-<li><a href="https://github.com/LikeLion-FE-React-Project-03/client/wiki/230306-Daily-Scrum">2023.03.06</a></li>
+<li><a href="https://github.com/LikeLion-FE-Final-Project-03/client/wiki/230306-Daily-Scrum">2023.03.06</a></li>
 </ul>
 </details>
 
 <details> 
 <summary>🌈 Weekly Scrum</summary>
 <ul>
-<li><a href="https://github.com/LikeLion-FE-React-Project-03/client/wiki/230305-Kick-Off">Kick-Off</a></li>
-<li><a href="https://github.com/LikeLion-FE-React-Project-03/client/wiki/230306-Sprint1-Scrum">Sprint1</a></li>
+<li><a href="https://github.com/LikeLion-FE-Final-Project-03/client/wiki/230305-Kick-Off">Kick-Off</a></li>
+<li><a href="https://github.com/LikeLion-FE-Final-Project-03/client/wiki/230306-Sprint1-Scrum">Sprint1</a></li>
 </ul>
 
 </details>
 
 # 🚦 Ground Rule
-- [🌳 Branch Strategy](https://github.com/LikeLion-FE-React-Project-03/client/wiki/Branch-Strategy)
-- [🖥️  Coding Convention](https://github.com/LikeLion-FE-React-Project-03/client/wiki/Code-Convention)
-- [💌 Commit Convention](https://github.com/LikeLion-FE-React-Project-03/client/wiki/Commit-Convention)
+- [🌳 Branch Strategy](https://github.com/LikeLion-FE-Final-Project-03/client/wiki/Branch-Strategy)
+- [🖥️  Coding Convention](https://github.com/LikeLion-FE-Final-Project-03/client/wiki/Code-Convention)
+- [💌 Commit Convention](https://github.com/LikeLion-FE-Final-Project-03/client/wiki/Commit-Convention)
