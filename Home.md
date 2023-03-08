@@ -1,10 +1,10 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:5F0080,100:FFFFFF)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:FD9500,100:FFFFFF)
 
 <h1> Welcome to the wiki! <a target="_blank" rel="noopener noreferrer" href="https://camo.githubusercontent.com/e8e7b06ecf583bc040eb60e44eb5b8e0ecc5421320a92929ce21522dbc34c891/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966"><img src="https://camo.githubusercontent.com/e8e7b06ecf583bc040eb60e44eb5b8e0ecc5421320a92929ce21522dbc34c891/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" width="35" data-canonical-src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="max-width: 100%;"></a> </h1> 
 
-멋쟁이사자 프론트엔드 스쿨 4기 프로젝트 3조의 wiki 페이지 오신 것을 환영해요!🚀
+멋쟁이사자 프론트엔드 스쿨 4기 파킹 리액트조 wiki 페이지 오신 것을 환영해요!🚀
 
 저희 팀의 룰과 스프린트 과정에서의 발자취를 남기는 공간입니다.
 
