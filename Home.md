@@ -32,6 +32,6 @@
 
 ## 주간 스프린트 회의
 
-|KickOff|Sprint1|Sprint2|Sprint3|
+|KickOff|Sprint0|Sprint1|Sprint2|
 |---|---|---|---|
 |[3월 5일]|[3월 6일 ~ 9일]|[3월 10일 ~ ?일]|3월 ?일 ~ ?일|
