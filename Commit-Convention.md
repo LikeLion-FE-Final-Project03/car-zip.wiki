@@ -22,6 +22,8 @@
 |🚨 `:rotating_light:`|setting|Eslint, dependency, config 파일 등의 수정 사항|
 
 
+<br>
+
 ### 아래 이미지 클릭하여 Gitmoji Extension 설치하러 가기
 
 <a href="https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode"> 
