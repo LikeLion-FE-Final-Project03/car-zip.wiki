@@ -5,7 +5,7 @@
 <details> 
 <summary>🌤️ Daily Scrum</summary>
 <ul>
-<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/230306-Daily-Scrum">2023.03.06</a></li>
+<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/230310-Daily-Scrum">2023.03.10</a></li>
 </ul>
 </details>
 
@@ -13,9 +13,15 @@
 <summary>🌈 Weekly Scrum</summary>
 <ul>
 <li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/230305-Kick-Off">Kick-Off</a></li>
-<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/230306-Sprint1-Scrum">Sprint1</a></li>
+<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/230306-Sprint1-Scrum">Sprint0</a></li>
 </ul>
+</details>
 
+<details> 
+<summary>📝 Meeting Notes</summary>
+<ul>
+<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/">회의 날짜</a></li>
+</ul>
 </details>
 
 # 🚦 Ground Rule
