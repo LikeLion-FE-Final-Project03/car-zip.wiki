@@ -15,4 +15,7 @@ main → develop → feature
 
 ### 🌿 Branch Name Format
 
-`develop` → `branchType/#issueNum`
+`develop` → `{branchType}/#{issueNum}`
+
+✅ `feature/#20`, `refactor/#77`
+⛔️ `bug/버그해결`, `feature/20`
