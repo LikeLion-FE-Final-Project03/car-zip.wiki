@@ -1,8 +1,9 @@
 ## Commit Message Form
 
-> [🙂 type] Description #IssueNum
+### [🫥 type] Description #IssueNum
 
 - 커밋 메세지는 한국어로 짧고 직관적으로 작성하기
+- 커밋 메세지 뒤에 이슈넘버를 붙여 추적하기 좋도록 하기
 - 자세한 사항은 깃 이슈에 작성하기
 
 ## Commit Convention with Git-moi
