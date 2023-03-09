@@ -17,5 +17,5 @@ main → develop → feature
 
 `develop` → `{branchType}/#{issueNum}`
 
-✅ `feature/#20`, `refactor/#77`
+✅ `feature/#20`, `refactor/#77` <br>
 ⛔️ `bug/버그해결`, `feature/20`
