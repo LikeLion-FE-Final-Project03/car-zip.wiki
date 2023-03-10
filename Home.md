@@ -14,7 +14,7 @@
 
 ## 프로젝트 구성원을 소개합니다😃
 
-|[조정현](https://github.com/hardy-is-cat)|[안승지](https://github.com/s-ja)|[황주희](https://github.com/Juhee-Hwang)|[강지윤](https://github.com/eeeyooon)|[박영범](https://github.com/choinamechoi)|
+|[조정현](https://github.com/hardy-is-cat)|[안승지](https://github.com/s-ja)|[황주희](https://github.com/Juhee-Hwang)|[강지윤](https://github.com/eeeyooon)|[최영범](https://github.com/choinamechoi)|
 |---|---|---|---|---|
 |![조정현](https://github.com/hardy-is-cat.png)|![안승지](https://github.com/s-ja.png)|![황주희](https://github.com/Juhee-Hwang.png)|![강지윤](https://github.com/eeeyooon.png)|![최영범](https://github.com/choinamechoi.png)|
 
