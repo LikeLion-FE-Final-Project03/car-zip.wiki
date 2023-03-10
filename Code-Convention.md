@@ -13,7 +13,7 @@
 - 속성명은 camelCase를 사용합니다. (ex. `className`, `onClick`)
 - 변수명은 camelCase를 사용합니다. 
 - CSS 파일명은 컴포넌트 이름과 동일하게 합니다. (ex. `Header.css`, `CookieBanner.css`)
-- 컴포넌트 최상단에 감싸는 태명은 `St{컴포넌트명}Wrapper`로 합니다.
+- 컴포넌트 최상단에 감싸는 태그명은 `St{컴포넌트명}Wrapper`로 합니다.
 - image, svg 파일명은 단어 사이 공백에 -를 사용합니다. (ex. `erase-check.svg`)
 - 이름을 통해 쓰임새를 알 수 있도록 합니다. (20자 미만, 직관적이게)
 - 이름의 맨 앞이나 맨 뒤에 언더바(_)를 사용하지 않습니다.
