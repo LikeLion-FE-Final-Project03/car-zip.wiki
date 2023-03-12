@@ -51,13 +51,13 @@
 
 ## 데이터 관리
 
-### Data JSON
+**Data JSON**
 
 - 후기 데이터 (회원 ID, 작성 내용, 추천/비추천 여부, 리뷰 JSON ID)
 - 회원 데이터 (JSON ID, 회원 ID)
 - 즐겨찾기 데이터(주차장 JSON ID, 회원ID)
 
-### Local Storage
+**Local Storage**
 
 - 검색 내역 관리
 
