@@ -20,7 +20,7 @@
 <details> 
 <summary>📝 Meeting Notes</summary>
 <ul>
-<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.12-Meeting">23.03.12-Meeting</a></li>
+<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.12-Meeting">23.03.12</a></li>
 </ul>
 </details>
 
