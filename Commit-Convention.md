@@ -13,7 +13,7 @@
 |✨ `:sparkles:`|feat|새로운 기능, UI 등|
 |🐛 `:bug:`|bug|버그 수정/리포트|
 |📝 `:memo:`|docs|문서화|
-|🎨 `:palette:`|style|css|
+|🎨 `:art:`|style|css|
 |⚡ `:zap:️`|code review|코드 리뷰 수용|
 |🔨 `:hammer:`|refactor|구조 변경, 리팩토링|
 |🔥 `:fire:`|remove or edit|파일 삭제 및 수정|
