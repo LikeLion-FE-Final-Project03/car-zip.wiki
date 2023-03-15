@@ -5,7 +5,7 @@
 <details> 
 <summary>🌤️ Daily Scrum</summary>
 <ul>
-<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/230310-Daily-Scrum">2023.03.10</a></li>
+<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.10-Daily-Scrum">2023.03.10</a></li>
 <li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.13-Daily-Scrum">2023.03.13</a></li>
 <li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.14-Daily-Scrum">2023.03.14</a></li>
 <li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.15-Daily-Scrum">2023.03.15</a></li>
