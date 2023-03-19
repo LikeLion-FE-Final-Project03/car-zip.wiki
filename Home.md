@@ -18,9 +18,8 @@
 |---|---|---|---|---|
 |![조정현](https://github.com/hardy-is-cat.png)|![안승지](https://github.com/s-ja.png)|![황주희](https://github.com/Juhee-Hwang.png)|![강지윤](https://github.com/eeeyooon.png)|![최영범](https://github.com/choinamechoi.png)|
 
-## 데일리 스크럼
+## 데일리 스크럼(03월)
 
-#### 프로젝트 0주차 (3월 5일~3월 9일)
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 ||||1|2|3|4|
