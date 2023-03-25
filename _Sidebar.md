@@ -14,7 +14,7 @@
 <li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.20-Daily-Scrum">2023.03.20</a></li>
 <li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.21-Daily-Scrum">2023.03.21</a></li>
 <li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.22-Daily-Scrum">2023.03.22</a></li>
-<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.23-Daily-Scrum">2023.03.23😋</a></li>
+<li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.23-Daily-Scrum-%F0%9F%98%8B">2023.03.23😋</a></li>
 <li><a href="https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.24-Daily-Scrum">2023.03.24</a></li>
 
 
