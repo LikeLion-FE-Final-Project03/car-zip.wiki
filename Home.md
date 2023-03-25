@@ -25,7 +25,7 @@
 ||||1|2|3|4|
 |5|6|7|8|9|[10](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.10-Daily-Scrum)|11|
 |12|[13](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.13-Daily-Scrum)|[14](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.14-Daily-Scrum)|[15](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.15-Daily-Scrum)|[16](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.16-Daily-Scrum)|[17](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.17-Daily-Scrum)|18|
-|19|20|21|22|23|24|25|
+|19|[20](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.20-Daily-Scrum)|[21](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.21-Daily-Scrum)|[22](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.22-Daily-Scrum)|[23](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.23-Daily-Scrum)|[24](https://github.com/LikeLion-FE-Final-Project03/car-zip/wiki/23.03.24-Daily-Scrum)|25|
 |26|27|28|29|30|31||
 
 
@@ -33,4 +33,4 @@
 
 |KickOff|Sprint0|Sprint1|Sprint2|
 |---|---|---|---|
-|[3월 5일]|[3월 6일 ~ 9일]|[3월 10일 ~ ?일]|3월 ?일 ~ ?일|
+|[3월 5일]|[3월 10일 ~ 17일]|[3월 18일 ~ 23일]|3월 24일 ~ 28일|
